@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoCycle | E-Waste Recycling</title>
+  <link rel="stylesheet" href="e-waste.css">
+</head>
+<body>
+
+<header class="header">
+  <a class="brand" href="#home"><span class="logo">♻</span> EcoCycle</a>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#how">How It Works</a>
+    <a href="#book">Book Pickup</a>
+    <a href="#rewards">Rewards</a>
+    <a href="#learn">Awareness</a>
+  </nav>
+
+  <a class="nav-cta" href="#book">Book a Pickup
+</header>
+
+<main>
+
+  <!-- Home Section -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <span class="eyebrow">A cleaner future starts with you</span>
+
+      <h1>Give your old electronics a <span>new life.</span></h1>
+
+      <p>
+        Recycle unused and damaged gadgets responsibly.
+        Schedule a doorstep pickup and earn eco-reward points
+        for taking care of our planet.
+      </p>
+
+      <div class="hero-buttons">
+        <a class="button primary" href="#book">Schedule Pickup →</a>
+        <a class="button secondary" href="#how">Learn how it works</a>
+      </div>
+
+      <div class="stats">
+        <div><strong>♻</strong><small>Responsible recycling</small></div>
+        <div><strong>★</strong><small>Eco reward points</small></div>
+        <div><strong>⌂</strong><small>Doorstep convenience</small></div>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="art-circle">
+        <div class="device phone">▯</div>
+        <div class="device laptop">▱</div>
+        <div class="leaf">🌿</div>
+        <div class="recycle">♻</div>
+      </div>
+
+      <div class="floating-card">
+        <span>🌎</span>
+        <div>
+          <b>Recycle today</b>
+          <small>Protect tomorrow</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section" id="how">
+    <div class="section-heading">
+      <span class="eyebrow">Simple process</span>
+      <h2>How it works</h2>
+      <p>Recycling your electronics is just three easy steps.</p>
+    </div>
+
+    <div class="steps">
+      <article class="step">
+        <div class="step-icon">①</div>
+        <h3>Select your e-waste</h3>
+        <p>Choose the electronic items you want to recycle.</p>
+      </article>
+
+      <article class="step">
+        <div class="step-icon">②</div>
+        <h3>Schedule a pickup</h3>
+        <p>Fill in your details and choose a convenient pickup date.</p>
+      </article>
+
+      <article class="step">
+        <div class="step-icon">③</div>
+        <h3>Earn eco-points</h3>
+        <p>Get estimated reward points for eligible items.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section class="booking section" id="book">
+    <div class="booking-intro">
+      <span class="eyebrow">Doorstep collection</span>
+      <h2>Book your e-waste pickup</h2>
+
+      <p>
+        Tell us what you want to recycle. This demo form saves
+        your booking in this browser only.
+      </p>
+
+      <div class="notice">
+        🌱 <b>Tip:</b> Remove personal data from devices
+        before handing them over for recycling.
+      </div>
+    </div>
+
+    <form id="bookingForm" class="form">
+
+      <div class="form-grid">
+        <label>
+          Full name
+          <input name="name" placeholder="Your name" required>
+        </label>
+
+        <label>
+          Contact number
+          <input name="phone" type="tel"
+                 placeholder="10-digit phone number"
+                 pattern="[0-9]{10}" required>
+        </label>
+
+        <label class="full">
+          Pickup address
+          <textarea name="address"
+                    placeholder="House / street / city / PIN"
+                    rows="2" required></textarea>
+        </label>
+
+        <label>
+          Item category
+          <select name="item" id="item" required>
+            <option value="">Select an item</option>
+            <option value="smartphone">Smartphone</option>
+            <option value="laptop">Laptop</option>
+            <option value="keyboard">Keyboard / Mouse</option>
+            <option value="powerbank">Power bank</option>
+            <option value="cables">Cables</option>
+            <option value="other">Other electronics</option>
+          </select>
+        </label>
+
+        <label>
+          Quantity
+          <input name="quantity" type="number"
+                 min="1" max="30" value="1" required>
+        </label>
+
+        <label class="full">
+          Preferred pickup date
+          <input name="date" type="date" id="date" required>
+        </label>
+      </div>
+
+      <div class="reward-preview">
+        <span>Estimated eco-points</span>
+        <strong id="pointsPreview">0 points</strong>
+      </div>
+
+      <button class="button primary full-button" type="submit">
+        Submit Pickup Request
+      </button>
+
+      <p class="form-foot">Demo only — no real pickup is scheduled.</p>
+    </form>
+  </section>
+
+  <!-- Rewards Section -->
+  <section class="section rewards" id="rewards">
+    <div class="section-heading">
+      <span class="eyebrow">Small actions, big impact</span>
+      <h2>Eco-reward calculator</h2>
+      <p>Estimated points for selected categories (illustrative values).</p>
+    </div>
+
+    <div class="reward-cards">
+      <div class="reward-card">
+        <span>📱</span>
+        <h3>Smartphone</h3>
+        <b>100 pts</b>
+      </div>
+
+      <div class="reward-card">
+        <span>💻</span>
+        <h3>Laptop</h3>
+        <b>250 pts</b>
+      </div>
+
+      <div class="reward-card">
+        <span>⌨️</span>
+        <h3>Keyboard / Mouse</h3>
+        <b>40 pts</b>
+      </div>
+
+      <div class="reward-card">
+        <span>🔋</span>
+        <h3>Power bank</h3>
+        <b>60 pts</b>
+      </div>
+
+      <div class="reward-card">
+        <span>🔌</span>
+        <h3>Cables</h3>
+        <b>20 pts</b>
+      </div>
+
+      <div class="reward-card">
+        <span>📦</span>
+        <h3>Other electronics</h3>
+        <b>30 pts</b>
+      </div>
+    </div>
+  </section>
+
+  <!-- Awareness Section -->
+  <section class="section awareness" id="learn">
+    <div class="awareness-copy">
+      <span class="eyebrow">Recycle responsibly</span>
+      <h2>Why e-waste needs special care</h2>
+
+      <p>
+        Some electronics can contain hazardous materials.
+        If they are handled or disposed of improperly,
+        they can harm people and the environment.
+      </p>
+
+      <div class="accordion">
+        <details>
+          <summary>Lead</summary>
+          <p>
+            Lead can be present in some electronic components.
+            Exposure can harm health, so electronics should
+            go to appropriate recycling channels.
+          </p>
+        </details>
+
+        <details>
+          <summary>Mercury</summary>
+          <p>
+            Some older electronic products may contain mercury.
+            Safe collection and processing helps prevent
+            environmental contamination.
+          </p>
+        </details>
+
+        <details>
+          <summary>Cadmium</summary>
+          <p>
+            Cadmium may be found in certain batteries and
+            electronic parts. Proper recycling reduces the risk
+            of it entering soil or water.
+          </p>
+        </details>
+      </div>
+    </div>
+
+    <div class="awareness-illustration">
+      🌍
+      <div>♻️</div>
+      <small>Reduce • Reuse • Recycle</small>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="brand">
+    <span class="logo">♻</span> EcoCycle
+  </div>
+
+  <p>Demo student project — promote responsible electronics recycling.</p>
+
+  <span>© <span id="year"></span> EcoCycle</span>
+</footer>
+
+<div id="toast" class="toast" role="status"></div>
+
+<script src="e-waste.js"></script>
+</body>
+</html>
